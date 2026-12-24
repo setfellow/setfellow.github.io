@@ -1,7 +1,19 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <script>if (!location.pathname.startsWith("/app")) location.replace("/");</script>
+    <script>
+      if (!location.pathname.startsWith("/app")) location.replace("/");
+      // Si falla la carga de un trozo de la app (versión antigua en caché), recarga una vez.
+      window.addEventListener("error", function (e) {
+        var t = e.target;
+        if (!t || t.tagName !== "SCRIPT" || (t.src || "").indexOf("/_expo/") < 0) return;
+        try {
+          if (sessionStorage.getItem("sf-recarga")) return;
+          sessionStorage.setItem("sf-recarga", "1");
+        } catch (_) { return; }
+        location.reload();
+      }, true);
+    </script>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
