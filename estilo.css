@@ -1,26 +1,29 @@
+/* Morado de noche, como la app. */
 :root {
-  --bg: #f4f2ee;
+  --bg: #f5f2fa;
   --surface: #ffffff;
-  --ink: #16161a;
-  --muted: #6b6a71;
-  --line: #e1ded7;
-  --accent: #e0352b;
+  --ink: #1a1426;
+  --muted: #6e6680;
+  --line: #e2daee;
+  --accent: #7b3fe4;
+  --glow: rgba(123, 63, 228, 0.14);
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #101013;
-    --surface: #1a1a1f;
-    --ink: #f3f2ef;
-    --muted: #a09fa7;
-    --line: #2c2c34;
-    --accent: #ff4b3e;
+    --bg: #120e1a;
+    --surface: #1c1626;
+    --ink: #f3f0f8;
+    --muted: #a69db8;
+    --line: #30273f;
+    --accent: #a06bff;
+    --glow: rgba(160, 107, 255, 0.18);
   }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--bg);
+  background: radial-gradient(1200px 520px at 85% -120px, var(--glow), transparent 70%) no-repeat, var(--bg);
   color: var(--ink);
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
