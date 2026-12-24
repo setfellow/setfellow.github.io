@@ -41,9 +41,11 @@
   <li><strong>Bloqueos y denuncias</strong> que hagas, para mantener la comunidad segura.</li>
 </ul>
 <h3>La cámara</h3>
-<p>Cuando escaneas una carta, la app manda una foto de la carta (solo el recuadro del marco) a <strong>PokeInvest</strong>, que la
-reconoce y nos dice qué carta es. Si PokeInvest no responde, la foto se analiza dentro de tu móvil. Setfellow no guarda esas fotos
-y no van unidas a tu cuenta.</p>
+<p>Cuando escaneas una carta, la app manda una foto de la carta (solo el recuadro del marco) a nuestro servidor, que se la pasa a
+<strong>Gemini</strong>, la inteligencia artificial de Google, para leer el número, el idioma y el nombre. Si no responde, la foto puede ir a
+<strong>PokeInvest</strong>, que también reconoce cartas, o se analiza dentro de tu móvil. Setfellow no guarda esas fotos y no van unidas
+a tu cuenta. Mientras usemos el plan gratuito de Gemini, Google puede usar lo que recibe para mejorar sus productos: por eso solo se
+manda la foto de la carta, nada tuyo.</p>
 
 <h2>Quién puede ver tus datos</h2>
 <ul>
@@ -55,7 +57,8 @@ y no van unidas a tu cuenta.</p>
 <h2>Servicios que usamos</h2>
 <ul>
   <li><strong>Supabase</strong> guarda las cuentas, las fotos de perfil y los datos de arriba, en servidores de la Unión Europea (Fráncfort, Alemania).</li>
-  <li><strong>PokeInvest</strong> (pokeinvest.io) reconoce las cartas de las fotos del escáner y da los precios de venta por idioma y por nota (PSA).</li>
+  <li><strong>Google (Gemini)</strong> lee las fotos del escáner para reconocer la carta.</li>
+  <li><strong>PokeInvest</strong> (pokeinvest.io) también puede reconocer cartas de las fotos del escáner y da los precios de venta por idioma y por nota (PSA).</li>
   <li><strong>Resend</strong> envía los correos con el código para entrar, desde servidores de la Unión Europea (Irlanda).</li>
   <li><strong>Expo</strong> entrega las actualizaciones de la app.</li>
   <li>Las imágenes de las cartas, los precios y los tipos de cambio se descargan de fuentes públicas (TCGdex, PokeInvest, Scrydex, las webs oficiales
@@ -95,9 +98,11 @@ sin compartir ningún dato.</p>
   code; never shown to anyone), the username and display name you choose, your card collection, your friendships, and any blocks or reports
   you make, plus your team (blue, red or yellow, which can be changed once a year) and, if you add one, your profile photo. Your friends can see
   your name, username, photo, team and collection; other signed-in users can only see your name, username, photo and team.</p>
-  <p>When you scan a card, a photo of the card (only the area inside the frame) is sent to PokeInvest, which recognises it and tells us which
-  card it is; if PokeInvest doesn't answer, the photo is analysed on your device. Setfellow doesn't store these photos and they aren't linked to your account.</p>
-  <p>We use Supabase (database, sign-in and profile photos, EU servers in Frankfurt), PokeInvest (card recognition and sold prices),
+  <p>When you scan a card, a photo of the card (only the area inside the frame) is sent to our server, which passes it to Google's Gemini AI to
+  read the card number, language and name; if that doesn't answer, it may go to PokeInvest, which also recognises cards, or be analysed on your
+  device. Setfellow doesn't store these photos and they aren't linked to your account. While we use Gemini's free plan, Google may use what it
+  receives to improve its products, which is why only the photo of the card is sent.</p>
+  <p>We use Supabase (database, sign-in and profile photos, EU servers in Frankfurt), Google Gemini (card recognition), PokeInvest (card recognition and sold prices),
   Resend (sign-in emails, EU servers in Ireland) and Expo (app updates).
   Card images, prices and exchange rates are downloaded from public sources (TCGdex, PokeInvest, Scrydex, official card websites, Frankfurter,
   jsDelivr) without any personal data. We do not use advertising or tracking tools and we never sell or share your data.</p>
