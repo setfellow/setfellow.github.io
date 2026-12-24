@@ -4,7 +4,7 @@
 .formulario input.codigo { font-size: 30px; letter-spacing: 10px; text-align: center; font-weight: 800; }
 .formulario button { padding: 13px; font-size: 17px; }
 button:disabled { opacity: .55; cursor: default; }
-button.secundario { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+button.secundario:not(.enlace):not(.chip) { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
 button.enlace { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; }
 .error { color: var(--accent); font-weight: 600; margin: 0; }
 
