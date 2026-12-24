@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi colección · Setfellow</title>
+<meta name="description" content="Entra con tu correo y mira tu colección de Setfellow.">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/cuenta/cuenta.css">
+<script type="module" src="/cuenta/app.js"></script>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<header>
+  <a class="marca" href="/"><img src="/icono.png" alt="">Setfellow</a>
+  <nav><a class="boton" href="/cuenta/">Mi colección</a></nav>
+</header>
+<main>
+<div id="cargando" class="caja centro">Cargando…</div>
+
+<section id="entrar" hidden>
+  <h1>Mi colección</h1>
+  <p class="sub">Entra con el correo de tu cuenta de Setfellow. Te enviamos un código de 6 cifras; no hace falta contraseña.</p>
+  <form id="form-correo" class="caja formulario">
+    <label for="correo">Correo electrónico</label>
+    <input id="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+    <button id="enviar" type="submit">Enviarme el código</button>
+    <p id="error-correo" class="error" hidden></p>
+  </form>
+  <p class="pequeno">¿Aún no tienes cuenta? Créala desde la app: Perfil → Crear cuenta o entrar. Al entrar aceptas las
+  <a href="/condiciones/">condiciones de uso</a> y la <a href="/privacidad/">política de privacidad</a>.</p>
+</section>
+
+<section id="codigo" hidden>
+  <h1>Escribe el código</h1>
+  <p class="sub">Lo hemos enviado a <b id="destino"></b>. Si no lo ves, mira en Spam o Promociones.</p>
+  <form id="form-codigo" class="caja formulario">
+    <label for="codigo-input">Código de 6 cifras</label>
+    <input id="codigo-input" class="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" required>
+    <button id="entrar-btn" type="submit">Entrar</button>
+    <p id="error-codigo" class="error" hidden></p>
+  </form>
+  <p class="pequeno"><button id="otro-correo" type="button" class="enlace">Usar otro correo</button></p>
+</section>
+
+<section id="coleccion" hidden>
+  <div class="perfil">
+    <div id="avatar" class="avatar">?</div>
+    <div class="perfil-txt"><h1 id="nombre"></h1><p id="usuario" class="pequeno"></p></div>
+    <button id="salir" type="button" class="secundario">Cerrar sesión</button>
+  </div>
+  <div class="caja valor">
+    <span class="etiqueta">TU COLECCIÓN VALE</span>
+    <strong id="valor">—</strong>
+    <p id="valor-nota" class="pequeno"></p>
+    <div id="stats" class="stats"></div>
+  </div>
+  <h2>Amigos</h2>
+  <div id="amigos" class="amigos"></div>
+  <div class="filtros">
+    <input id="buscar" type="search" placeholder="Buscar por nombre o número">
+    <label class="check"><input id="solo-cambio" type="checkbox"> Solo para cambio o venta</label>
+  </div>
+  <div id="idiomas" class="chips"></div>
+  <div id="contenido"></div>
+  <p class="pequeno">Para añadir o quitar cartas, usa la app. Los cambios aparecen aquí en unos segundos.</p>
+</section>
+</main>
+<footer>
+  <div class="enlaces">
+    <a href="/ayuda/">Ayuda</a>
+    <a href="/privacidad/">Privacidad</a>
+    <a href="/condiciones/">Condiciones de uso</a>
+    <a href="/borrar-cuenta/">Borrar tu cuenta</a>
+    <a href="mailto:soporte@setfellow.com">soporte@setfellow.com</a>
+  </div>
+  Setfellow es una app no oficial. No está afiliada, patrocinada ni aprobada por Nintendo, Creatures, GAME FREAK ni The Pokémon Company.
+  Pokémon y los nombres e imágenes de las cartas son marcas y propiedad de sus respectivos dueños.
+</footer>
+</body>
+</html>
