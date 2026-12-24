@@ -1,32 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página no encontrada · Setfellow</title>
-<meta name="description" content="Esta página no existe.">
-<link rel="icon" href="/favicon.png">
-<link rel="stylesheet" href="/estilo.css">
-</head>
-<body>
-<header>
-  <a class="marca" href="/"><img src="/icono.png" alt="">Setfellow</a>
-  <nav><a class="boton" href="/cuenta/">Mi colección</a></nav>
-</header>
-<main>
-<h1>Esta página no existe</h1>
-<p><a href="/">Volver al inicio</a></p>
-</main>
-<footer>
-  <div class="enlaces">
-    <a href="/ayuda/">Ayuda</a>
-    <a href="/privacidad/">Privacidad</a>
-    <a href="/condiciones/">Condiciones de uso</a>
-    <a href="/borrar-cuenta/">Borrar tu cuenta</a>
-    <a href="mailto:soporte@setfellow.com">soporte@setfellow.com</a>
-  </div>
-  Setfellow es una app no oficial. No está afiliada, patrocinada ni aprobada por Nintendo, Creatures, GAME FREAK ni The Pokémon Company.
-  Pokémon y los nombres e imágenes de las cartas son marcas y propiedad de sus respectivos dueños.
-</footer>
+  <head>
+    <script>if (!location.pathname.startsWith("/app")) location.replace("/");</script>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Setfellow</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/app/favicon.ico"/></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/app/_expo/static/js/web/__common-50b4294cc23c14831811419c1f35188c.js" defer></script><script src="/app/_expo/static/js/web/entry-eb9991d1ba8f606e6379ade288bfd72e.js" defer></script>
 </body>
 </html>
