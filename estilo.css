@@ -1,23 +1,13 @@
 /* Morado de noche, como la app. */
 :root {
-  --bg: #f5f2fa;
-  --surface: #ffffff;
-  --ink: #1a1426;
-  --muted: #6e6680;
-  --line: #e2daee;
-  --accent: #7b3fe4;
-  --glow: rgba(123, 63, 228, 0.14);
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #120e1a;
-    --surface: #1c1626;
-    --ink: #f3f0f8;
-    --muted: #a69db8;
-    --line: #30273f;
-    --accent: #a06bff;
-    --glow: rgba(160, 107, 255, 0.18);
-  }
+  --bg: #0b0620;
+  --surface: #170a30;
+  --ink: #f3f0f8;
+  --muted: #b3a8c8;
+  --line: #3a2560;
+  --accent: #a06bff;
+  --glow: rgba(160, 107, 255, 0.16);
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -31,7 +21,8 @@ a { color: var(--accent); }
 header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 header { display: flex; align-items: center; gap: 12px; padding-top: 28px; padding-bottom: 8px; }
 header a.marca { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: -0.3px; }
-header img { width: 36px; height: 36px; border-radius: 9px; }
+header img { width: 38px; height: 38px; border-radius: 9px; }
+img.wordmark { width: auto; height: 26px; border-radius: 0; }
 nav { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 15px; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--ink); }
@@ -44,7 +35,7 @@ p, li { color: var(--ink); }
 .idioma { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
 .pequeno { font-size: 14px; color: var(--muted); }
 .heroe { text-align: center; padding: 32px 0 8px; }
-.heroe img { width: 96px; height: 96px; border-radius: 22px; }
+.heroe img.logo-heroe { width: 100%; max-width: 400px; height: auto; display: block; margin: 0 auto; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .heroe h1 { font-size: 40px; margin-top: 18px; }
 .ventajas { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 28px 0; }
 .ventajas .caja { margin: 0; }
@@ -62,3 +53,8 @@ nav a.boton { color: #fff; }
 .centro { text-align: center; }
 .comunidad { margin: 8px 0 28px; }
 .comunidad h2 { margin-top: 0; }
+.comunidad { overflow: hidden; padding-top: 0; }
+.comunidad img.banner { display: block; width: calc(100% + 44px); max-width: none; margin: 0 -22px 18px; height: auto; aspect-ratio: 1052 / 233; object-fit: cover; }
+.marca-pie { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.marca-pie img { width: 32px; height: 32px; border-radius: 50%; }
+.marca-pie img.wordmark { width: auto; height: 20px; border-radius: 0; }
