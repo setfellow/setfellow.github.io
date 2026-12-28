@@ -58,3 +58,9 @@ nav a.boton { color: #fff; }
 .marca-pie { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
 .marca-pie img { width: 32px; height: 32px; border-radius: 50%; }
 .marca-pie img.wordmark { width: auto; height: 20px; border-radius: 0; }
+/* Toque de neón: bordes morados finos que brillan un poco, como en la app. */
+.caja { border-color: rgba(190, 61, 255, 0.42); box-shadow: 0 0 16px rgba(190, 61, 255, 0.18); }
+a.boton, button:not(.enlace):not(.chip) { box-shadow: 0 0 16px rgba(170, 100, 255, 0.5); }
+header img:not(.wordmark), .marca-pie img:not(.wordmark) { box-shadow: 0 0 10px rgba(190, 61, 255, 0.55); }
+img.wordmark { filter: drop-shadow(0 0 6px rgba(190, 61, 255, 0.55)); }
+.heroe h1 { text-shadow: 0 0 18px rgba(190, 61, 255, 0.4); }
