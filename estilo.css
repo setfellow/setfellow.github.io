@@ -32,7 +32,7 @@ header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 header { display: flex; align-items: center; gap: 12px; padding-top: 28px; padding-bottom: 8px; }
 header a.marca { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: -0.3px; }
 header img { width: 36px; height: 36px; border-radius: 9px; }
-nav { margin-left: auto; display: flex; gap: 16px; font-size: 15px; }
+nav { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 15px; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--ink); }
 h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.8px; margin: 28px 0 8px; }
@@ -60,3 +60,5 @@ a.boton:hover, button:not(.enlace):not(.chip):hover { filter: brightness(1.06); 
 a.boton.grande { padding: 13px 26px; font-size: 17px; margin-top: 6px; }
 nav a.boton { color: #fff; }
 .centro { text-align: center; }
+.comunidad { margin: 8px 0 28px; }
+.comunidad h2 { margin-top: 0; }
